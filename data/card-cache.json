@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T05:09:27.004Z",
+  "fetched_at": "2026-11-29T14:45:23.136Z",
   "configured": true,
   "cards": [
     {
@@ -79,11 +79,11 @@
                 "record": "17-2-0",
                 "champion": false,
                 "won": false,
-                "best": -170,
+                "best": -162,
                 "book": "DraftKings",
-                "consensus": -170,
-                "fair": -152,
-                "implied": 60.4
+                "consensus": -162,
+                "fair": -146,
+                "implied": 59.3
               },
               "b": {
                 "id": "4275020",
@@ -91,13 +91,13 @@
                 "record": "30-1-0",
                 "champion": false,
                 "won": false,
-                "best": 142,
+                "best": 136,
                 "book": "DraftKings",
-                "consensus": 142,
-                "fair": 152,
-                "implied": 39.6
+                "consensus": 136,
+                "fair": 146,
+                "implied": 40.7
               },
-              "hold": 4.29,
+              "hold": 4.2,
               "books": 1,
               "priced": true,
               "bout": 13,
@@ -618,11 +618,11 @@
                 "record": "21-5-0",
                 "champion": false,
                 "won": false,
-                "best": -130,
+                "best": -135,
                 "book": "DraftKings",
-                "consensus": -130,
-                "fair": -119,
-                "implied": 54.3
+                "consensus": -135,
+                "fair": -123,
+                "implied": 55.1
               },
               "b": {
                 "id": "5110006",
@@ -630,13 +630,13 @@
                 "record": "17-6-0",
                 "champion": false,
                 "won": false,
-                "best": 110,
+                "best": 114,
                 "book": "DraftKings",
-                "consensus": 110,
-                "fair": 119,
-                "implied": 45.7
+                "consensus": 114,
+                "fair": 123,
+                "implied": 44.9
               },
-              "hold": 4.14,
+              "hold": 4.18,
               "books": 1,
               "priced": true,
               "bout": 1,
