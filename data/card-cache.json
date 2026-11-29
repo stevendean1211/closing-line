@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T23:07:12.821Z",
+  "fetched_at": "2026-11-29T01:02:37.369Z",
   "configured": true,
   "cards": [
     {
@@ -284,11 +284,16 @@
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
-            },
+            }
+          ]
+        },
+        {
+          "label": "Prelims",
+          "fights": [
             {
               "id": "401936244",
               "eventId": "600062700",
-              "start": "2026-12-05T18:00Z",
+              "start": "2026-12-05T15:00Z",
               "weight": "Featherweight",
               "rounds": 3,
               "titleFight": false,
@@ -326,15 +331,10 @@
               "books": 1,
               "priced": true,
               "bout": 8,
-              "section": "Main Card",
+              "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
-            }
-          ]
-        },
-        {
-          "label": "Prelims",
-          "fights": [
+            },
             {
               "id": "401933601",
               "eventId": "600062700",
