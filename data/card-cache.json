@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T04:39:08.199Z",
+  "fetched_at": "2026-11-29T05:09:27.004Z",
   "configured": true,
   "cards": [
     {
@@ -291,51 +291,6 @@
           "label": "Prelims",
           "fights": [
             {
-              "id": "401936244",
-              "eventId": "600062700",
-              "start": "2026-12-05T15:00Z",
-              "weight": "Featherweight",
-              "rounds": 3,
-              "titleFight": false,
-              "state": "pre",
-              "completed": false,
-              "winnerId": null,
-              "winnerName": null,
-              "method": null,
-              "endedAt": null,
-              "a": {
-                "id": "5146696",
-                "name": "Luke Riley",
-                "record": "14-0-0",
-                "champion": false,
-                "won": false,
-                "best": -135,
-                "book": "DraftKings",
-                "consensus": -135,
-                "fair": -123,
-                "implied": 55.1
-              },
-              "b": {
-                "id": "5109762",
-                "name": "Gabriel Santos",
-                "record": "12-2-0",
-                "champion": false,
-                "won": false,
-                "best": 114,
-                "book": "DraftKings",
-                "consensus": 114,
-                "fair": 123,
-                "implied": 44.9
-              },
-              "hold": 4.18,
-              "books": 1,
-              "priced": true,
-              "bout": 8,
-              "section": "Prelims",
-              "isMain": false,
-              "boundBy": "athlete-id"
-            },
-            {
               "id": "401933601",
               "eventId": "600062700",
               "start": "2026-12-05T15:00Z",
@@ -373,7 +328,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 7,
+              "bout": 8,
               "section": "Prelims",
               "isMain": false
             },
@@ -417,7 +372,7 @@
               "hold": 4.13,
               "books": 1,
               "priced": true,
-              "bout": 6,
+              "bout": 7,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -460,7 +415,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 5,
+              "bout": 6,
               "section": "Prelims",
               "isMain": false
             },
@@ -504,7 +459,7 @@
               "hold": 4.13,
               "books": 1,
               "priced": true,
-              "bout": 4,
+              "bout": 5,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -549,7 +504,7 @@
               "hold": 4.14,
               "books": 1,
               "priced": true,
-              "bout": 3,
+              "bout": 4,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -592,6 +547,51 @@
                 "implied": 39.1
               },
               "hold": 4.45,
+              "books": 1,
+              "priced": true,
+              "bout": 3,
+              "section": "Prelims",
+              "isMain": false,
+              "boundBy": "athlete-id"
+            },
+            {
+              "id": "401936244",
+              "eventId": "600062700",
+              "start": "2026-12-05T15:00Z",
+              "weight": "Featherweight",
+              "rounds": 3,
+              "titleFight": false,
+              "state": "pre",
+              "completed": false,
+              "winnerId": null,
+              "winnerName": null,
+              "method": null,
+              "endedAt": null,
+              "a": {
+                "id": "5146696",
+                "name": "Luke Riley",
+                "record": "14-0-0",
+                "champion": false,
+                "won": false,
+                "best": -135,
+                "book": "DraftKings",
+                "consensus": -135,
+                "fair": -123,
+                "implied": 55.1
+              },
+              "b": {
+                "id": "5109762",
+                "name": "Gabriel Santos",
+                "record": "12-2-0",
+                "champion": false,
+                "won": false,
+                "best": 114,
+                "book": "DraftKings",
+                "consensus": 114,
+                "fair": 123,
+                "implied": 44.9
+              },
+              "hold": 4.18,
               "books": 1,
               "priced": true,
               "bout": 2,
