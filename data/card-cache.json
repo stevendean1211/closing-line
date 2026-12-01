@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T17:47:36.785Z",
+  "fetched_at": "2026-12-01T08:07:51.523Z",
   "configured": true,
   "cards": [
     {
@@ -9,7 +9,7 @@
       "date": "2026-12-05",
       "start": "2026-12-05T15:00Z",
       "venue": "ANB Arena, Riyadh",
-      "count": 13,
+      "count": 14,
       "pricedCount": 11,
       "sections": [
         {
@@ -34,11 +34,11 @@
                 "record": "24-6-0",
                 "champion": false,
                 "won": false,
-                "best": -166,
+                "best": -175,
                 "book": "DraftKings",
-                "consensus": -166,
-                "fair": -150,
-                "implied": 60
+                "consensus": -175,
+                "fair": -156,
+                "implied": 60.9
               },
               "b": {
                 "id": "4421784",
@@ -46,16 +46,16 @@
                 "record": "17-1-0",
                 "champion": false,
                 "won": false,
-                "best": 140,
+                "best": 145,
                 "book": "DraftKings",
-                "consensus": 140,
-                "fair": 150,
-                "implied": 40
+                "consensus": 145,
+                "fair": 156,
+                "implied": 39.1
               },
-              "hold": 4.07,
+              "hold": 4.45,
               "books": 1,
               "priced": true,
-              "bout": 13,
+              "bout": 14,
               "section": "Main Card",
               "isMain": true,
               "boundBy": "athlete-id"
@@ -100,7 +100,7 @@
               "hold": 4.2,
               "books": 1,
               "priced": true,
-              "bout": 12,
+              "bout": 13,
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -145,7 +145,7 @@
               "hold": 4.14,
               "books": 1,
               "priced": true,
-              "bout": 11,
+              "bout": 12,
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -169,11 +169,11 @@
                 "record": "15-3-0",
                 "champion": false,
                 "won": false,
-                "best": 154,
+                "best": 140,
                 "book": "DraftKings",
-                "consensus": 154,
-                "fair": 165,
-                "implied": 37.8
+                "consensus": 140,
+                "fair": 150,
+                "implied": 40
               },
               "b": {
                 "id": "5212748",
@@ -181,16 +181,16 @@
                 "record": "12-1-0",
                 "champion": false,
                 "won": false,
-                "best": -185,
+                "best": -166,
                 "book": "DraftKings",
-                "consensus": -185,
-                "fair": -165,
-                "implied": 62.2
+                "consensus": -166,
+                "fair": -150,
+                "implied": 60
               },
-              "hold": 4.28,
+              "hold": 4.07,
               "books": 1,
               "priced": true,
-              "bout": 10,
+              "bout": 11,
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -235,7 +235,7 @@
               "hold": 4.25,
               "books": 1,
               "priced": true,
-              "bout": 9,
+              "bout": 10,
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -280,7 +280,7 @@
               "hold": 4.28,
               "books": 1,
               "priced": true,
-              "bout": 8,
+              "bout": 9,
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -330,7 +330,7 @@
               "hold": 4.18,
               "books": 1,
               "priced": true,
-              "bout": 7,
+              "bout": 8,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -354,11 +354,11 @@
                 "record": "16-2-0",
                 "champion": false,
                 "won": false,
-                "best": -175,
+                "best": -185,
                 "book": "DraftKings",
-                "consensus": -175,
-                "fair": -159,
-                "implied": 61.4
+                "consensus": -185,
+                "fair": -165,
+                "implied": 62.2
               },
               "b": {
                 "id": "5236383",
@@ -366,16 +366,16 @@
                 "record": "15-1-0",
                 "champion": false,
                 "won": false,
-                "best": 150,
+                "best": 154,
                 "book": "DraftKings",
-                "consensus": 150,
-                "fair": 159,
-                "implied": 38.6
+                "consensus": 154,
+                "fair": 165,
+                "implied": 37.8
               },
-              "hold": 3.64,
+              "hold": 4.28,
               "books": 1,
               "priced": true,
-              "bout": 6,
+              "bout": 7,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -420,7 +420,7 @@
               "hold": 4.14,
               "books": 1,
               "priced": true,
-              "bout": 5,
+              "bout": 6,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -465,7 +465,7 @@
               "hold": 4.14,
               "books": 1,
               "priced": true,
-              "bout": 4,
+              "bout": 5,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -508,7 +508,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 3,
+              "bout": 4,
               "section": "Prelims",
               "isMain": false
             },
@@ -552,7 +552,7 @@
               "hold": 4.18,
               "books": 1,
               "priced": true,
-              "bout": 2,
+              "bout": 3,
               "section": "Prelims",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -585,6 +585,48 @@
                 "id": "4275043",
                 "name": "JunYong Park",
                 "record": "19-7-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "hold": null,
+              "books": 0,
+              "priced": false,
+              "bout": 2,
+              "section": "Prelims",
+              "isMain": false
+            },
+            {
+              "id": "401937586",
+              "eventId": "600062700",
+              "start": "2026-12-05T15:00Z",
+              "weight": "Middleweight",
+              "rounds": 3,
+              "titleFight": false,
+              "state": "pre",
+              "completed": false,
+              "winnerId": null,
+              "winnerName": null,
+              "method": null,
+              "endedAt": null,
+              "a": {
+                "id": "5212599",
+                "name": "Anvarbek Daniyalbekov",
+                "record": "8-0-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "b": {
+                "id": "4341572",
+                "name": "Robert Bryczek",
+                "record": "18-8-0",
                 "champion": false,
                 "won": false,
                 "best": null,
