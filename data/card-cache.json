@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T20:05:14.113Z",
+  "fetched_at": "2026-12-05T05:14:22.434Z",
   "configured": true,
   "cards": [
     {
@@ -34,11 +34,11 @@
                 "record": "24-6-0",
                 "champion": false,
                 "won": false,
-                "best": -180,
+                "best": -175,
                 "book": "DraftKings",
-                "consensus": -180,
-                "fair": -161,
-                "implied": 61.6
+                "consensus": -175,
+                "fair": -156,
+                "implied": 60.9
               },
               "b": {
                 "id": "4300149",
@@ -46,13 +46,13 @@
                 "record": "16-5-0",
                 "champion": false,
                 "won": false,
-                "best": 150,
+                "best": 145,
                 "book": "DraftKings",
-                "consensus": 150,
-                "fair": 161,
-                "implied": 38.4
+                "consensus": 145,
+                "fair": 156,
+                "implied": 39.1
               },
-              "hold": 4.29,
+              "hold": 4.45,
               "books": 1,
               "priced": true,
               "bout": 14,
@@ -124,11 +124,11 @@
                 "record": "14-0-0",
                 "champion": false,
                 "won": false,
-                "best": -122,
+                "best": -120,
                 "book": "DraftKings",
-                "consensus": -122,
-                "fair": -111,
-                "implied": 52.6
+                "consensus": -120,
+                "fair": -109,
+                "implied": 52.2
               },
               "b": {
                 "id": "5109762",
@@ -136,13 +136,13 @@
                 "record": "12-2-0",
                 "champion": false,
                 "won": false,
-                "best": 102,
+                "best": 100,
                 "book": "DraftKings",
-                "consensus": 102,
-                "fair": 111,
-                "implied": 47.4
+                "consensus": 100,
+                "fair": 109,
+                "implied": 47.8
               },
-              "hold": 4.46,
+              "hold": 4.55,
               "books": 1,
               "priced": true,
               "bout": 12,
@@ -259,11 +259,11 @@
                 "record": "7-0-0",
                 "champion": false,
                 "won": false,
-                "best": -185,
+                "best": -192,
                 "book": "DraftKings",
-                "consensus": -185,
-                "fair": -165,
-                "implied": 62.2
+                "consensus": -192,
+                "fair": -171,
+                "implied": 63.1
               },
               "b": {
                 "id": "3994033",
@@ -271,13 +271,13 @@
                 "record": "20-12-1",
                 "champion": false,
                 "won": false,
-                "best": 154,
+                "best": 160,
                 "book": "DraftKings",
-                "consensus": 154,
-                "fair": 165,
-                "implied": 37.8
+                "consensus": 160,
+                "fair": 171,
+                "implied": 36.9
               },
-              "hold": 4.28,
+              "hold": 4.21,
               "books": 1,
               "priced": true,
               "bout": 9,
@@ -354,11 +354,11 @@
                 "record": "16-2-0",
                 "champion": false,
                 "won": false,
-                "best": -192,
+                "best": -205,
                 "book": "DraftKings",
-                "consensus": -192,
-                "fair": -171,
-                "implied": 63.1
+                "consensus": -205,
+                "fair": -177,
+                "implied": 64
               },
               "b": {
                 "id": "5236383",
@@ -366,13 +366,13 @@
                 "record": "15-1-0",
                 "champion": false,
                 "won": false,
-                "best": 160,
+                "best": 164,
                 "book": "DraftKings",
-                "consensus": 160,
-                "fair": 171,
-                "implied": 36.9
+                "consensus": 164,
+                "fair": 177,
+                "implied": 36
               },
-              "hold": 4.21,
+              "hold": 5.09,
               "books": 1,
               "priced": true,
               "bout": 7,
@@ -399,11 +399,11 @@
                 "record": "21-5-0",
                 "champion": false,
                 "won": false,
-                "best": -135,
+                "best": -142,
                 "book": "DraftKings",
-                "consensus": -135,
-                "fair": -123,
-                "implied": 55.1
+                "consensus": -142,
+                "fair": -129,
+                "implied": 56.3
               },
               "b": {
                 "id": "5110006",
@@ -411,13 +411,13 @@
                 "record": "17-6-0",
                 "champion": false,
                 "won": false,
-                "best": 114,
+                "best": 120,
                 "book": "DraftKings",
-                "consensus": 114,
-                "fair": 123,
-                "implied": 44.9
+                "consensus": 120,
+                "fair": 129,
+                "implied": 43.7
               },
-              "hold": 4.18,
+              "hold": 4.13,
               "books": 1,
               "priced": true,
               "bout": 6,
@@ -447,8 +447,8 @@
                 "best": 105,
                 "book": "DraftKings",
                 "consensus": 105,
-                "fair": 114,
-                "implied": 46.8
+                "fair": 112,
+                "implied": 47.2
               },
               "b": {
                 "id": "5013686",
@@ -456,13 +456,13 @@
                 "record": "11-3-0",
                 "champion": false,
                 "won": false,
-                "best": -125,
+                "best": -120,
                 "book": "DraftKings",
-                "consensus": -125,
-                "fair": -114,
-                "implied": 53.2
+                "consensus": -120,
+                "fair": -112,
+                "implied": 52.8
               },
-              "hold": 4.34,
+              "hold": 3.33,
               "books": 1,
               "priced": true,
               "bout": 5,
@@ -531,11 +531,11 @@
                 "record": "9-0-0",
                 "champion": false,
                 "won": false,
-                "best": -125,
+                "best": -130,
                 "book": "DraftKings",
-                "consensus": -125,
-                "fair": -114,
-                "implied": 53.2
+                "consensus": -130,
+                "fair": -116,
+                "implied": 53.7
               },
               "b": {
                 "id": "5345640",
@@ -546,10 +546,10 @@
                 "best": 105,
                 "book": "DraftKings",
                 "consensus": 105,
-                "fair": 114,
-                "implied": 46.8
+                "fair": 116,
+                "implied": 46.3
               },
-              "hold": 4.34,
+              "hold": 5.3,
               "books": 1,
               "priced": true,
               "bout": 3,
@@ -615,14 +615,14 @@
               "a": {
                 "id": "5212599",
                 "name": "Anvarbek Daniyalbekov",
-                "record": "8-0-0",
+                "record": "14-1-0",
                 "champion": false,
                 "won": false,
-                "best": -285,
+                "best": -290,
                 "book": "DraftKings",
-                "consensus": -285,
-                "fair": -244,
-                "implied": 71
+                "consensus": -290,
+                "fair": -249,
+                "implied": 71.4
               },
               "b": {
                 "id": "4341572",
@@ -630,13 +630,13 @@
                 "record": "18-8-0",
                 "champion": false,
                 "won": false,
-                "best": 230,
+                "best": 235,
                 "book": "DraftKings",
-                "consensus": 230,
-                "fair": 244,
-                "implied": 29
+                "consensus": 235,
+                "fair": 249,
+                "implied": 28.6
               },
-              "hold": 4.33,
+              "hold": 4.21,
               "books": 1,
               "priced": true,
               "bout": 1,
