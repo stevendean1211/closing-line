@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T17:39:49.133Z",
+  "fetched_at": "2026-12-16T08:15:56.929Z",
   "configured": true,
   "cards": [
     {
@@ -10,7 +10,7 @@
       "start": "2027-01-16T22:00Z",
       "venue": "American Airlines Center, Dallas, TX",
       "count": 13,
-      "pricedCount": 0,
+      "pricedCount": 1,
       "sections": [
         {
           "label": "Main Card",
@@ -34,10 +34,11 @@
                 "record": "21-5-0",
                 "champion": false,
                 "won": false,
-                "best": null,
-                "book": null,
-                "consensus": null,
-                "fair": null
+                "best": -105,
+                "book": "DraftKings",
+                "consensus": -105,
+                "fair": 104,
+                "implied": 48.9
               },
               "b": {
                 "id": "3023804",
@@ -45,17 +46,19 @@
                 "record": "19-6-0",
                 "champion": false,
                 "won": false,
-                "best": null,
-                "book": null,
-                "consensus": null,
-                "fair": null
+                "best": -115,
+                "book": "DraftKings",
+                "consensus": -115,
+                "fair": -104,
+                "implied": 51.1
               },
-              "hold": null,
-              "books": 0,
-              "priced": false,
+              "hold": 4.71,
+              "books": 1,
+              "priced": true,
               "bout": 13,
               "section": "Main Card",
-              "isMain": true
+              "isMain": true,
+              "boundBy": "athlete-id"
             },
             {
               "id": "401934435",
