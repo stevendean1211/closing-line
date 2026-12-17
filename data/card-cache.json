@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T12:04:51.897Z",
+  "fetched_at": "2026-12-17T21:37:38.462Z",
   "configured": true,
   "cards": [
     {
@@ -34,11 +34,11 @@
                 "record": "21-5-0",
                 "champion": false,
                 "won": false,
-                "best": 105,
+                "best": 114,
                 "book": "DraftKings",
-                "consensus": 105,
-                "fair": 114,
-                "implied": 46.8
+                "consensus": 114,
+                "fair": 123,
+                "implied": 44.9
               },
               "b": {
                 "id": "3023804",
@@ -46,13 +46,13 @@
                 "record": "19-6-0",
                 "champion": false,
                 "won": false,
-                "best": -125,
+                "best": -135,
                 "book": "DraftKings",
-                "consensus": -125,
-                "fair": -114,
-                "implied": 53.2
+                "consensus": -135,
+                "fair": -123,
+                "implied": 55.1
               },
-              "hold": 4.34,
+              "hold": 4.18,
               "books": 1,
               "priced": true,
               "bout": 13,
