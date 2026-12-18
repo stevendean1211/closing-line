@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T21:37:38.462Z",
+  "fetched_at": "2026-12-18T03:14:04.107Z",
   "configured": true,
   "cards": [
     {
@@ -606,7 +606,7 @@
       "date": "2027-02-06",
       "start": "2027-02-06T19:00Z",
       "venue": "Afterpay Arena, Sydney, NSW",
-      "count": 11,
+      "count": 13,
       "pricedCount": 2,
       "sections": [
         {
@@ -652,7 +652,7 @@
               "hold": 4.19,
               "books": 1,
               "priced": true,
-              "bout": 11,
+              "bout": 13,
               "section": "Main Card",
               "isMain": true,
               "boundBy": "athlete-id"
@@ -697,7 +697,7 @@
               "hold": 4.13,
               "books": 1,
               "priced": true,
-              "bout": 10,
+              "bout": 12,
               "section": "Main Card",
               "isMain": false,
               "boundBy": "athlete-id"
@@ -740,7 +740,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 9,
+              "bout": 11,
               "section": "Main Card",
               "isMain": false
             },
@@ -782,7 +782,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 8,
+              "bout": 10,
               "section": "Main Card",
               "isMain": false
             },
@@ -824,7 +824,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 7,
+              "bout": 9,
               "section": "Main Card",
               "isMain": false
             },
@@ -866,7 +866,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 6,
+              "bout": 8,
               "section": "Main Card",
               "isMain": false
             }
@@ -913,7 +913,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 5,
+              "bout": 7,
               "section": "Prelims",
               "isMain": false
             },
@@ -955,7 +955,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 4,
+              "bout": 6,
               "section": "Prelims",
               "isMain": false
             },
@@ -997,7 +997,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 3,
+              "bout": 5,
               "section": "Prelims",
               "isMain": false
             },
@@ -1039,7 +1039,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 2,
+              "bout": 4,
               "section": "Prelims",
               "isMain": false
             },
@@ -1071,6 +1071,90 @@
                 "id": "4354420",
                 "name": "Jimmy Crute",
                 "record": "14-4-2",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "hold": null,
+              "books": 0,
+              "priced": false,
+              "bout": 3,
+              "section": "Prelims",
+              "isMain": false
+            },
+            {
+              "id": "401945367",
+              "eventId": "600062420",
+              "start": "2027-02-06T19:00Z",
+              "weight": "Middleweight",
+              "rounds": 3,
+              "titleFight": false,
+              "state": "pre",
+              "completed": false,
+              "winnerId": null,
+              "winnerName": null,
+              "method": null,
+              "endedAt": null,
+              "a": {
+                "id": "5344659",
+                "name": "Ben Johnston",
+                "record": "5-2-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "b": {
+                "id": "5350158",
+                "name": "Preston LaGrange",
+                "record": "7-1-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "hold": null,
+              "books": 0,
+              "priced": false,
+              "bout": 2,
+              "section": "Prelims",
+              "isMain": false
+            },
+            {
+              "id": "401945368",
+              "eventId": "600062420",
+              "start": "2027-02-06T19:00Z",
+              "weight": "Middleweight",
+              "rounds": 3,
+              "titleFight": false,
+              "state": "pre",
+              "completed": false,
+              "winnerId": null,
+              "winnerName": null,
+              "method": null,
+              "endedAt": null,
+              "a": {
+                "id": "4694832",
+                "name": "Cam Rowston",
+                "record": "15-4-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "b": {
+                "id": "4412813",
+                "name": "Ismail Naurdiev",
+                "record": "26-8-0",
                 "champion": false,
                 "won": false,
                 "best": null,
