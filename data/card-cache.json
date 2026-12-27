@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T23:24:16.441Z",
+  "fetched_at": "2026-12-27T02:43:24.149Z",
   "configured": true,
   "cards": [
     {
@@ -9,7 +9,7 @@
       "date": "2027-01-16",
       "start": "2027-01-16T22:00Z",
       "venue": "American Airlines Center, Dallas, TX",
-      "count": 13,
+      "count": 14,
       "pricedCount": 1,
       "sections": [
         {
@@ -55,7 +55,7 @@
               "hold": 4.18,
               "books": 1,
               "priced": true,
-              "bout": 13,
+              "bout": 14,
               "section": "Main Card",
               "isMain": true,
               "boundBy": "athlete-id"
@@ -98,7 +98,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 12,
+              "bout": 13,
               "section": "Main Card",
               "isMain": false
             },
@@ -140,7 +140,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 11,
+              "bout": 12,
               "section": "Main Card",
               "isMain": false
             },
@@ -182,7 +182,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 10,
+              "bout": 11,
               "section": "Main Card",
               "isMain": false
             },
@@ -224,7 +224,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 9,
+              "bout": 10,
               "section": "Main Card",
               "isMain": false
             },
@@ -266,7 +266,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 8,
+              "bout": 9,
               "section": "Main Card",
               "isMain": false
             }
@@ -313,7 +313,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 7,
+              "bout": 8,
               "section": "Prelims",
               "isMain": false
             },
@@ -355,7 +355,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 6,
+              "bout": 7,
               "section": "Prelims",
               "isMain": false
             },
@@ -397,7 +397,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 5,
+              "bout": 6,
               "section": "Prelims",
               "isMain": false
             },
@@ -439,7 +439,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 4,
+              "bout": 5,
               "section": "Prelims",
               "isMain": false
             },
@@ -481,7 +481,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 3,
+              "bout": 4,
               "section": "Prelims",
               "isMain": false
             },
@@ -523,7 +523,7 @@
               "hold": null,
               "books": 0,
               "priced": false,
-              "bout": 2,
+              "bout": 3,
               "section": "Prelims",
               "isMain": false
             },
@@ -555,6 +555,48 @@
                 "id": "5068617",
                 "name": "Toshiomi Kazama",
                 "record": "11-5-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "hold": null,
+              "books": 0,
+              "priced": false,
+              "bout": 2,
+              "section": "Prelims",
+              "isMain": false
+            },
+            {
+              "id": "401954298",
+              "eventId": "600062421",
+              "start": "2027-01-16T22:00Z",
+              "weight": "Middleweight",
+              "rounds": 3,
+              "titleFight": false,
+              "state": "pre",
+              "completed": false,
+              "winnerId": null,
+              "winnerName": null,
+              "method": null,
+              "endedAt": null,
+              "a": {
+                "id": "5401598",
+                "name": "Douglas da Lapa",
+                "record": "7-0-0",
+                "champion": false,
+                "won": false,
+                "best": null,
+                "book": null,
+                "consensus": null,
+                "fair": null
+              },
+              "b": {
+                "id": "5291733",
+                "name": "Jackson McVey",
+                "record": "8-2-0",
                 "champion": false,
                 "won": false,
                 "best": null,
